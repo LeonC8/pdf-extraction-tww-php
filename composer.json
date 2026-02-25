@@ -1,0 +1,16 @@
+{
+    "name": "yacht/spec-extractor",
+    "description": "Yacht PDF spec extractor and brochure restyler (PHP)",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "autoload": {
+        "psr-4": {}
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

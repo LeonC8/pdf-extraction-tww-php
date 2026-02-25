@@ -1,0 +1,14 @@
+Options -Indexes
+
+# Route all requests through index.php (Apache mod_rewrite)
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?route=$1 [QSA,L]
+
+# Increase upload limits (override php.ini for Apache)
+php_value upload_max_filesize 50M
+php_value post_max_size 60M
+php_value max_execution_time 300
+php_value max_input_time 300
+php_value memory_limit 512M
